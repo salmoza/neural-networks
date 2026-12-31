@@ -7,7 +7,7 @@ NumPy-only neural network implementation for music genre classification on the G
 ## Implemented Sections
 
 ### 1. Data Preparation
-- **Dataset:** GTZAN Music Genre Classification (`features_30_sec.csv`) — 1,000 clips across 10 genres with 57 numeric audio features after dropping `filename` and `length`. Checks for missing values and class counts.
+- **Dataset:** [GTZAN Music Genre Classification](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification?resource=download) (`features_30_sec.csv`) — 1,000 clips across 10 genres with 57 numeric audio features after dropping `filename` and `length`. Checks for missing values and class counts.
 - **Label Encoding:** Genre names encoded as integers `0–9` with `LabelEncoder`.
 - **Data Split:** Stratified **70% train / 15% validation / 15% test** split using two `train_test_split` calls with `SEED = 42`.
 - **Standardization:** `StandardScaler` fitted on the training set only, then applied to the validation and test sets to avoid data leakage.
